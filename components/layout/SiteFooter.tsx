@@ -163,10 +163,11 @@ export function SiteFooter() {
           </p>
           <p>A {business.parentCompany} venture</p>
           <p>
-            Website by{" "}
-            <a href="https://www.leeenterprisesunlimited.com/" target="_blank" rel="noopener" className="hover:text-white">
+            Built and operated by{" "}
+            <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4 hover:text-white">
               Lee Enterprises Unlimited
             </a>
+            .
           </p>
         </div>
       </div>
